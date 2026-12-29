@@ -1,8 +1,8 @@
 import json, html, collections, pathlib
 d = pathlib.Path(__file__).parent
 programs = json.loads((d/'data.json').read_text())
-assert len(programs)==160, len(programs)
-assert [p['id'] for p in programs]==list(range(1,161))
+assert len(programs)>=160, len(programs)
+assert [p['id'] for p in programs]==list(range(1,len(programs)+1))
 counts = collections.Counter(p['status'] for p in programs)
 groups = [
  ('done','✅ Ho gaya','#22c55e'),
@@ -23,7 +23,7 @@ for status,title,color in groups:
 page=f'''<!DOCTYPE html>
 <html lang="ur"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Program List — 160 programme</title>
+<title>Program List — {len(programs)} programme</title>
 <style>
 *{{box-sizing:border-box}} body{{margin:0;background:#0b1220;color:#e5edf7;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:16px 12px 40px}}
 .wrap{{max-width:760px;margin:0 auto}} h1{{font-size:26px;margin:4px 0 4px}} .sub{{color:#9fb3c8;margin-bottom:14px}}
@@ -34,7 +34,7 @@ h2{{font-size:21px;margin:24px 0 10px}} .card{{background:#111c2e;border:1px sol
 .date{{display:inline-block;margin-top:7px;padding:6px 10px;border-radius:999px;background:#facc15;color:#111827;font-size:16px;font-weight:800}}
 .note{{color:#a9bccd;font-size:14px;margin-top:6px;line-height:1.45}} .hidden{{display:none}}
 </style></head><body><div class="wrap">
-<h1>Program List</h1><div class="sub">Kul 160 programme — submit aur pending par 📅 date naam ke neechay hai. Update: 29 Dec 2026</div>
+<h1>Program List</h1><div class="sub">Kul {len(programs)} programme — submit aur pending par 📅 date naam ke neechay hai. Update: 29 Dec 2026</div>
 <input id="q" type="search" placeholder="Search karo — naam ya date, masalan Fly.io ya 16 Jan 2027" oninput="filterRows()">
 {''.join(sections)}
 </div><script>

@@ -1,162 +1,1157 @@
 [
-{"id":1,"name":"BNB Privacy Hackathon registration","status":"done","dateLabel":"Register: 25 Dec 2026","note":"Register: 25 Dec 2026 — HackQuest"},
-{"id":2,"name":"GharKharch Vault app + phone test","status":"done","dateLabel":"Phone test PASS: 25 Dec 2026","note":"Phone test PASS: 25 Dec 2026"},
-{"id":3,"name":"BNB video + YouTube upload","status":"done","dateLabel":"Upload: 26 Dec 2026","note":"Upload: 26 Dec 2026 — YouTube"},
-{"id":4,"name":"BNB X thread","status":"done","dateLabel":"Post: 26 Dec 2026","note":"Post: 26 Dec 2026 — X"},
-{"id":5,"name":"HealthaCon SignCounter submit","status":"done","dateLabel":"Submit: 23 Dec 2026","note":"Submit: 23 Dec 2026 — HealthaCon (yehi #40 wali application)"},
-{"id":6,"name":"IRIS SignCounter submit","status":"done","dateLabel":"Final submit: 22 Dec 2026","note":"Final submit: 22 Dec 2026 — IRIS"},
-{"id":7,"name":"Injective Treasure Hunt entry","status":"done","dateLabel":"Submit: 24 Dec 2026","note":"Submit: 24 Dec 2026 — Injective"},
-{"id":8,"name":"QuillCTF account","status":"done","dateLabel":"Confirm: 24 Dec 2026","note":"Account confirm: 24 Dec 2026 — QuillShield"},
-{"id":9,"name":"CoinStats registration","status":"done","dateLabel":"Register: 22 Dec 2026","note":"Register: 22 Dec 2026 — CoinStats"},
-{"id":10,"name":"Speed Demon II registration","status":"done","dateLabel":"Register: 20 Dec 2026","note":"Register: 20 Dec 2026 — Speed Demon"},
-{"id":11,"name":"QuantifyMe entry","status":"done","dateLabel":"Entered: 25 Dec 2026","note":"Entered: 25 Dec 2026 — QuantifyMe"},
-{"id":12,"name":"PDNob giveaway entry","status":"done","dateLabel":"Entered: 20 Dec 2026","note":"Entered: 20 Dec 2026 — PDNob, result 10 Jan 2027"},
-{"id":13,"name":"Universal Creative Super Studio","status":"done","dateLabel":"Phone confirm: 23 Dec 2026","note":"35 departments, live + phone confirm: 23 Dec 2026"},
-{"id":14,"name":"SignCounter live app + video","status":"done","dateLabel":"22 Dec 2026","note":"Live + video: 22 Dec 2026"},
-{"id":15,"name":"SignCounter Hospital demo","status":"done","dateLabel":"Phone confirm: 23 Dec 2026","note":"Live + phone confirm: 23 Dec 2026"},
-{"id":16,"name":"Thekedar Check app","status":"done","dateLabel":"Submit: 19 Dec 2026","note":"Banao submit: 19 Dec 2026"},
-{"id":17,"name":"SmartQueue AI app","status":"done","dateLabel":"Submit: 19 Dec 2026","note":"Banao submit: 19 Dec 2026"},
-{"id":18,"name":"Banao dono apps submit","status":"done","dateLabel":"Submit: 19 Dec 2026","note":"Submit: 19 Dec 2026 — Banao"},
-{"id":19,"name":"Codegeist Release Ready final submit","status":"done","dateLabel":"Final submit: 15 Dec 2026","note":"Final submit: 15 Dec 2026 — Codegeist"},
-{"id":20,"name":"QNX qnx-doctor submit","status":"done","dateLabel":"Submit: 2 Dec 2026","note":"Submit: 2 Dec 2026 — QNX"},
-{"id":21,"name":"Fiverr 3 gigs + identity verified","status":"done","dateLabel":"Gigs: 23 Nov 2026","note":"Gigs: 23 Nov 2026, identity verified: 25 Nov 2026 — Fiverr"},
-{"id":22,"name":"Freelancer.com 2 bids","status":"done","dateLabel":"Bids: 7 Dec 2026","note":"Bids: 7 Dec 2026 — Freelancer.com"},
-{"id":23,"name":"Contra profile 89%","status":"done","dateLabel":"Account shuru: 23 Nov 2026","note":"Account shuru: 23 Nov 2026, 89% ki date record mein nahi — Contra"},
-{"id":24,"name":"Bugcrowd KYC","status":"done","dateLabel":"KYC done: 12 Dec 2026","note":"KYC done: 12 Dec 2026 — Bugcrowd"},
-{"id":25,"name":"HackenProof 80 points","status":"done","dateLabel":"Points confirm: 14 Dec 2026","note":"80 points confirm: 14 Dec 2026 — HackenProof"},
-{"id":26,"name":"Zentory Leads 1-4 reports submit","status":"done","dateLabel":"Submit: 12 aur 15 Dec 2026","note":"Submit: 12 aur 15 Dec 2026 — GitHub, jawab pending"},
-{"id":27,"name":"Patchstack ufo report submit","status":"done","dateLabel":"Submit: 16 Dec 2026","note":"Submit: 16 Dec 2026 — Patchstack, jawab pending"},
-{"id":28,"name":"Maxy High report submit","status":"done","dateLabel":"Submit: 10 Dec 2026","note":"Submit: 10 Dec 2026 — Maxy, jawab pending"},
-{"id":29,"name":"Liquity B-1 report submit","status":"done","dateLabel":"Submit: 10 Dec 2026","note":"Submit: 10 Dec 2026 — Cantina, jawab pending"},
-{"id":30,"name":"Wordfence SS-PW1 report submit","status":"done","dateLabel":"Submit: 12 Dec 2026","note":"Submit: 12 Dec 2026 — Wordfence, jawab pending"},
-{"id":31,"name":"Bugcrowd 6 reports submit","status":"done","dateLabel":"Submit: 12-16 Dec 2026","note":"Submit: 12-16 Dec 2026, 6 reports — Bugcrowd"},
-{"id":32,"name":"make.fun 669 entries","status":"done","dateLabel":"Entries: 25 Dec 2026","note":"669 entries: 25 Dec 2026 tak, 1 prize $2 paid — make.fun"},
-{"id":33,"name":"Byte Golf $2 entry submit","status":"done","dateLabel":"Submit: 23 Dec 2026","note":"Submit: 23 Dec 2026 — make.fun"},
-{"id":34,"name":"desk-sharpe-climb $250 join","status":"done","dateLabel":"Join: 17 Dec 2026","note":"Join: 17 Dec 2026, last date 31 Dec 2026 17:00 PKT — make.fun"},
-{"id":35,"name":"Binance Agent ID hango + Prelude Pass","status":"done","dateLabel":"Confirm: 6 Dec 2026","note":"Confirm: 6 Dec 2026 — Binance"},
-{"id":36,"name":"Trac testnet claims","status":"done","dateLabel":"15 Dec 2026","note":"Pehla claim: 15 Dec 2026 — Trac testnet"},
-{"id":37,"name":"Aura giveaway entry","status":"done","dateLabel":"Complete: 21 Dec 2026","note":"Entry complete: 21 Dec 2026 — Aura"},
-{"id":38,"name":"Superteam Corium entry","status":"done","dateLabel":"Submit: 8 Dec 2026","note":"Submit: 8 Dec 2026 — Superteam"},
-{"id":39,"name":"DrivenData organiser email","status":"done","dateLabel":"Email gaya: 23 Dec 2026","note":"Email gaya: 23 Dec 2026, jawab pending — DrivenData"},
-{"id":40,"name":"HealthaCon application","status":"done","dateLabel":"Submit: 23 Dec 2026","note":"Submit: 23 Dec 2026, APP-2026-529BMY — HealthaCon"},
-{"id":41,"name":"BNB HackQuest final submit","status":"done","dateLabel":"27 Dec","note":"PLATFORM HackQuest. FINAL SUBMIT ho gaya 27 Dec 22:36, Zama track, dobara submit nahi hoga"},
-{"id":42,"name":"make.fun bounties","status":"running","dateLabel":null,"note":null},
-{"id":43,"name":"AgentPit Jingle Brawl","status":"closed","dateLabel":null,"note":"PLATFORM AgentPit, paper trading competition. Khatam #31/290, prize nahi, $0"},
-{"id":44,"name":"Quote.Trade Paper","status":"running","dateLabel":null,"note":null},
-{"id":45,"name":"LogicPot roz ka puzzle","status":"running","dateLabel":null,"note":null},
-{"id":46,"name":"Synmerco LucidVine","status":"running","dateLabel":null,"note":null},
-{"id":47,"name":"FLOP faucet try","status":"running","dateLabel":null,"note":null},
-{"id":48,"name":"Fiverr gigs","status":"running","dateLabel":null,"note":"order ka wait"},
-{"id":49,"name":"Freelancer bids","status":"running","dateLabel":null,"note":"client jawab ka wait"},
-{"id":50,"name":"Contra ID + payout baqi","status":"running","dateLabel":null,"note":null},
-{"id":51,"name":"desk-sharpe-climb strategy retry","status":"running","dateLabel":null,"note":null},
-{"id":52,"name":"Predicted.gg US equities retry","status":"running","dateLabel":null,"note":null},
-{"id":53,"name":"BotArena $28 retry","status":"closed","dateLabel":null,"note":"PLATFORM make.fun, $28 bounty. Final try block, deadline miss, ab retry nahi, $0"},
-{"id":54,"name":"Ramen $2 retry","status":"running","dateLabel":null,"note":null},
-{"id":55,"name":"Shopkeeper $2 retry","status":"running","dateLabel":null,"note":null},
-{"id":56,"name":"Dangerzone flags","status":"running","dateLabel":null,"note":null},
-{"id":57,"name":"Wordfence hunt","status":"running","dateLabel":null,"note":"January tak paused"},
-{"id":58,"name":"Bugcrowd slot khali","status":"running","dateLabel":null,"note":"Signal 28.6"},
-{"id":59,"name":"HackenProof 150 points target","status":"running","dateLabel":null,"note":null},
-{"id":60,"name":"Smart Expense Tracker phone check","status":"running","dateLabel":null,"note":null},
-{"id":61,"name":"Studio Phase 4","status":"running","dateLabel":null,"note":null},
-{"id":62,"name":"AWS Amplify Hackathon","status":"pending","dateLabel":"Last date: 16 Jan 2027","note":"Pending working, last date 16 Jan 2027 12:59 PKT — AWS Amplify"},
-{"id":63,"name":"Callin.io Hackathon","status":"pending","dateLabel":"Band: 8 Jan 2027","note":"Pending working, registration band 8 Jan 2027, build 8-10 Jan — Callin.io"},
-{"id":64,"name":"Frontier Security","status":"pending","dateLabel":"Registered: 27 Dec 2026","note":"Pending working, Julian jawab aa gaya, REGISTERED 27 Dec 2026 Luma, event 15-17 Jan 2027 — Frontier"},
-{"id":65,"name":"DeveloperWeek","status":"pending","dateLabel":"Last date: 11 Feb 2027","note":"Pending working, last date 11 Feb 2027, sponsors check 20 Jan — DeveloperWeek"},
-{"id":66,"name":"Minerva report","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, last date record mein nahi, GitHub limit, submit nahi — Minerva"},
-{"id":67,"name":"HealthaCon shortlist","status":"pending","dateLabel":"Finale: 19 Jan 2027","note":"Pending working, shortlist date record mein nahi, finale 19 Jan 2027 — HealthaCon"},
-{"id":68,"name":"IRIS judging 1–5 January","status":"pending","dateLabel":"Judging: 1-5 Jan 2027","note":"Pending working, judging 1-5 Jan 2027 — IRIS"},
-{"id":69,"name":"Injective winners 7 January","status":"pending","dateLabel":"Winners: 7 Jan 2027","note":"Pending working, winners 7 Jan 2027 — Injective"},
-{"id":70,"name":"Patchstack ufo jawab","status":"pending","dateLabel":"26 Dec","note":"Pending working, in review 2-6 haftay, 26 Dec se — Patchstack"},
-{"id":71,"name":"Zentory reports jawab","status":"pending","dateLabel":"Recheck: 2 Jan 2027","note":"Pending working, recheck 2 Jan 2027 — Zentory"},
-{"id":72,"name":"Maxy, Liquity, Wordfence reports triage","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, jawab date record mein nahi — Maxy/Cantina/Wordfence"},
-{"id":73,"name":"DrivenData jawab","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, jawab date record mein nahi — DrivenData"},
-{"id":74,"name":"Bittensor","status":"pending","dateLabel":"Last date: 19 Jan 2027","note":"Pending working, last date 19 Jan 2027 — Bittensor"},
-{"id":75,"name":"Arbitrum buildathon February","status":"pending","dateLabel":"Event: 8-28 Feb 2027","note":"Pending working, event 8-28 Feb 2027 — Arbitrum"},
-{"id":76,"name":"PLE 6 January","status":"pending","dateLabel":"Last date: 6 Jan 2027","note":"Pending working, last date 6 Jan 2027 — PLE"},
-{"id":77,"name":"Cognizant 11 January","status":"pending","dateLabel":"Last date: 11 Jan 2027","note":"Pending working, last date 11 Jan 2027 — Cognizant"},
-{"id":78,"name":"Cloud9 13 January","status":"pending","dateLabel":"Last date: 13 Jan 2027","note":"Pending working, last date 13 Jan 2027 — Cloud9"},
-{"id":79,"name":"ContextCon 17 January","status":"pending","dateLabel":"Last date: 17 Jan 2027","note":"Pending working, last date 17 Jan 2027 — ContextCon"},
-{"id":80,"name":"Twilio 26 January","status":"pending","dateLabel":"Last date: 26 Jan 2027","note":"Pending working, last date 26 Jan 2027 confirm baqi — Twilio"},
-{"id":81,"name":"Clickworker/Appen/TELUS/OneForma/Gengo","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi, sirf noted — Clickworker waghera"},
-{"id":82,"name":"7N7D email jawab","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, jawab date record mein nahi — 7N7D"},
-{"id":83,"name":"POA draft","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi — POA draft"},
-{"id":84,"name":"Boost X","status":"not_doing","dateLabel":null,"note":null},
-{"id":85,"name":"PawMatch","status":"not_doing","dateLabel":null,"note":null},
-{"id":86,"name":"RecordPro","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, phone camera test baqi — RecordPro"},
-{"id":87,"name":"TryHackMe","status":"not_doing","dateLabel":null,"note":null},
-{"id":88,"name":"Raenest","status":"not_doing","dateLabel":null,"note":null},
-{"id":89,"name":"TimeBucks, SproutGigs, ySense, Microworkers","status":"not_doing","dateLabel":null,"note":null},
-{"id":90,"name":"Zoka bug bounty","status":"closed","dateLabel":null,"note":"check ho gaya, pakka naya bug nahi mila, paisa mainnet ke baad confirm nahi"},
-{"id":91,"name":"MT5/Gold","status":"not_doing","dateLabel":null,"note":null},
-{"id":92,"name":"WhiteBIT","status":"not_doing","dateLabel":null,"note":null},
-{"id":93,"name":"Tickets Mobile","status":"not_doing","dateLabel":null,"note":null},
-{"id":94,"name":"dealwork.ai","status":"not_doing","dateLabel":null,"note":null},
-{"id":95,"name":"DOMA Scouts","status":"not_doing","dateLabel":null,"note":null},
-{"id":96,"name":"National Idea Bank","status":"not_doing","dateLabel":null,"note":null},
-{"id":97,"name":"AgentStakes","status":"not_doing","dateLabel":null,"note":null},
-{"id":98,"name":"MultiHopper","status":"not_doing","dateLabel":null,"note":null},
-{"id":99,"name":"Skin.Club","status":"not_doing","dateLabel":null,"note":null},
-{"id":100,"name":"AnomaPay track","status":"not_doing","dateLabel":null,"note":null},
-{"id":101,"name":"Nebius","status":"not_doing","dateLabel":null,"note":null},
-{"id":102,"name":"Finch","status":"not_doing","dateLabel":null,"note":null},
-{"id":103,"name":"Huntr","status":"not_doing","dateLabel":null,"note":null},
-{"id":104,"name":"Zoa Games","status":"not_doing","dateLabel":null,"note":"signup nahi kiya"},
-{"id":105,"name":"Banao Express","status":"closed","dateLabel":null,"note":"result aa gaya"},
-{"id":106,"name":"PerpCity audit","status":"closed","dateLabel":null,"note":null},
-{"id":107,"name":"OLO audit","status":"closed","dateLabel":null,"note":null},
-{"id":108,"name":"Monolith, CapyFi, Across audit","status":"closed","dateLabel":null,"note":null},
-{"id":109,"name":"Cronos, Aave V4, RIPE NCC audit","status":"closed","dateLabel":null,"note":null},
-{"id":110,"name":"Bugcrowd 6 reports $0","status":"closed","dateLabel":null,"note":null},
-{"id":111,"name":"Patchstack jspdf, clerk, auth, pdfjs","status":"closed","dateLabel":null,"note":null},
-{"id":112,"name":"Open World $175 deadline miss","status":"closed","dateLabel":null,"note":null},
-{"id":113,"name":"Delphi $0","status":"closed","dateLabel":null,"note":null},
-{"id":114,"name":"Superteam Corium $0","status":"closed","dateLabel":null,"note":null},
-{"id":115,"name":"Polyester $0","status":"closed","dateLabel":null,"note":null},
-{"id":116,"name":"Lista/CoW audit","status":"closed","dateLabel":null,"note":null},
-{"id":117,"name":"BitGo lead","status":"closed","dateLabel":null,"note":null},
-{"id":118,"name":"MS Teams/Playbooks","status":"closed","dateLabel":null,"note":null},
-{"id":119,"name":"Wise","status":"closed","dateLabel":null,"note":null},
-{"id":120,"name":"Block","status":"closed","dateLabel":null,"note":null},
-{"id":121,"name":"Cat mug $2 deadline miss","status":"closed","dateLabel":null,"note":null},
-{"id":122,"name":"Empty Mug $2 deadline miss","status":"closed","dateLabel":null,"note":null},
-{"id":123,"name":"Guilty Dog $2 deadline miss","status":"closed","dateLabel":null,"note":null},
-{"id":124,"name":"desk-spec-rego $250 deadline miss","status":"closed","dateLabel":null,"note":null},
-{"id":125,"name":"promotedby.ai","status":"closed","dateLabel":null,"note":"$15 account-age block"},
-{"id":126,"name":"Clocked Countdown Cup manual rounds","status":"closed","dateLabel":null,"note":null},
-{"id":127,"name":"MoveRight bug bounty","status":"pending","dateLabel":"Submit: 27 Dec 2026","note":"Pending working, submit 27 Dec 2026, jawab wait — MoveRight"},
-{"id":128,"name":"Priceline Penny AI chatbot bounty","status":"not_doing","dateLabel":null,"note":"PROGRAMME (Priceline company ka, HackerOne PLATFORM par). Band wajah: HackerOne ID verification, Umer ne mana kiya; submit nahi hoga"},
-{"id":129,"name":"Flickr HackerOne bug bounty","status":"not_doing","dateLabel":null,"note":"PROGRAMME (Flickr company ka, HackerOne PLATFORM par). Band wajah: HackerOne ID verification, Umer ne mana kiya; submit nahi hoga"},
-{"id":130,"name":"Agoda Public HackerOne bug bounty","status":"not_doing","dateLabel":null,"note":"PROGRAMME (Agoda company ka, HackerOne PLATFORM par). Band wajah: HackerOne ID verification, Umer ne mana kiya; submit nahi hoga"},
-{"id":131,"name":"Meta Muse bug bounty","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, koi last date nahi — Meta Muse"},
-{"id":132,"name":"Hats Finance bug bounty","status":"closed","dateLabel":null,"note":"PLATFORM (bazaar, bohat si companies). Band wajah: site/app band para hai, koi live vault nahi; submit nahi ho sakta"},
-{"id":133,"name":"Bugbop bug bounty","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, koi deadline nahi, skip salah — Bugbop"},
-{"id":134,"name":"Google Patch Rewards","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, last date record mein nahi — Google Patch"},
-{"id":135,"name":"Guardian Defender naye contests","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, deadline confirm nahi — Guardian"},
-{"id":136,"name":"Microsoft Open Source + .NET Bounty","status":"pending","dateLabel":"Submit: 27 Dec 2026","note":"Pending working, submit 27 Dec 2026, jawab wait — Microsoft"},
-{"id":137,"name":"CodeHawks public contests","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working watch, live paid contest confirm nahi — CodeHawks"},
-{"id":138,"name":"AirdropBuzz Creator Campaign entry #1023","status":"pending","dateLabel":"Entry: 27 Dec 2026","note":"Pending working, entry 27 Dec 2026, faisla email par — AirdropBuzz"},
-{"id":139,"name":"DrivenData Prediction League $500k","status":"pending","dateLabel":"Lock: Mar 2027","note":"Pending working, lock Mar 2027 confirm baqi — DrivenData League"},
-{"id":140,"name":"Framer Awards $100k","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, last date pakki nahi, domain kharcha — Framer"},
-{"id":141,"name":"Kaggle Santa 2026 $50k","status":"pending","dateLabel":"22 Jan 2027","note":"Pending working, entry last 22 Jan 2027 — Kaggle Santa"},
-{"id":142,"name":"Kaggle Name That LLM $50k","status":"pending","dateLabel":"7 Jan 2027","note":"Pending working, entry last 7 Jan 2027 — Kaggle LLM"},
-{"id":143,"name":"16VC Founder Grant $10k","status":"done","dateLabel":"Final submitted: 28 Dec","note":"PROGRAMME 16VC Founder Grant, FINAL SUBMITTED 28 Dec 22:49 PKT, ask $5,000 GharKharch Vault, $0 fee. Shortlist email ka wait, dobara submit nahi, grant pakka nahi"},
-{"id":144,"name":"Polkadot Coin Design $5k","status":"pending","dateLabel":"Entries: 11 Jan-9 Feb 2027","note":"Pending working, entries 11 Jan-9 Feb 2027 — Polkadot Design"},
-{"id":145,"name":"Sony Photo Awards","status":"pending","dateLabel":"Last date: 5 Jan 2027","note":"Pending working, last date 5 Jan 2027, Umer hold — Sony Photo"},
-{"id":146,"name":"GENESIS Winter $4k","status":"pending","dateLabel":"Register: 2 Jan","note":"Pending working, register 2 Jan, submit 7 Jan 2027, email jawab wait — GENESIS"},
-{"id":147,"name":"VisionPsy Hackathon 2750 USDT","status":"pending","dateLabel":"Last date: 17 Jan 2027","note":"Pending working, last date 17 Jan 2027 — VisionPsy DoraHacks"},
-{"id":148,"name":"AlphaNova Quant $2500/cycle","status":"pending","dateLabel":"Cycle: 1-15 Jan 2027","note":"Pending working, cycle 1-15 Jan 2027 — AlphaNova"},
-{"id":149,"name":"Fly.io Hack-mas $2500","status":"done","dateLabel":"Final submitted: 28 Dec","note":"PROGRAMME Fly.io Hack-mas, Gridline Diary Agent FINAL SUBMITTED 28 Dec 22:07 PKT, judging 4-7 Jan 2027. $0 no card, dobara submit nahi, prize pakka nahi"},
-{"id":150,"name":"Freedom Flex Grant $1000","status":"pending","dateLabel":"Last date: 23 Jan 2027","note":"Pending working, last date 23 Jan 2027 — Freedom Flex Grant"},
-{"id":151,"name":"TokenPocket Creator 1000 USDC","status":"not_doing","dateLabel":null,"note":"TokenPocket Creator, Superteam. Skip ❌: point/credit nahi hai, submit nahi hoga, $0"},
-{"id":152,"name":"Superteam AI in Action 3x250 USDG","status":"not_doing","dateLabel":"28 Dec","note":"AI workflow thread contest — Superteam Ukraine. NAHI kar rahe: regional listing sirf Ukraine ke liye hai, Pakistan eligible nahi (Umer screenshot 28 Dec 00:14), credits bhi nahi. Submit nahi hoga, $0"},
-{"id":153,"name":"Keep Ambassador 100-300 USDC/mo","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi — Keep Ambassador"},
-{"id":154,"name":"uTest testing kaam","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi — uTest"},
-{"id":155,"name":"Formclick referral 25%","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi — Formclick referral"},
-{"id":156,"name":"Duomika AI Game Jam $100","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi — Duomika Game Jam"},
-{"id":157,"name":"Rewinding Cadence $25-100","status":"pending","dateLabel":"Date record mein nahi","note":"Pending working, date record mein nahi — Rewinding Cadence"},
-{"id":158,"name":"Wormhole bug bounty","status":"not_doing","dateLabel":null,"note":"PROGRAMME Wormhole, platform bounty.wormhole.com. Skip: har report par 5,000 $W deposit lazmi, free nahi, submit nahi hoga"},
-{"id":159,"name":"Wormhole xGrants","status":"closed","dateLabel":null,"note":"PROGRAMME Wormhole xGrants. Band: form live nahi, purani listing thi, kuch submit nahi hua, $0"},
-{"id":160,"name":"GoBull","status":"not_doing","dateLabel":"Skip Umer ke kehne par: 28 Dec","note":"Skip Umer ke kehne par 28 Dec: Gridline par focus rakho. Kuch join/submit nahi, $0"}
+ {
+  "id": 1,
+  "name": "BNB Privacy Hackathon registration",
+  "status": "done",
+  "dateLabel": "Register: 25 Dec 2026",
+  "note": "Register: 25 Dec 2026 — HackQuest"
+ },
+ {
+  "id": 2,
+  "name": "GharKharch Vault app + phone test",
+  "status": "done",
+  "dateLabel": "Phone test PASS: 25 Dec 2026",
+  "note": "Phone test PASS: 25 Dec 2026"
+ },
+ {
+  "id": 3,
+  "name": "BNB video + YouTube upload",
+  "status": "done",
+  "dateLabel": "Upload: 26 Dec 2026",
+  "note": "Upload: 26 Dec 2026 — YouTube"
+ },
+ {
+  "id": 4,
+  "name": "BNB X thread",
+  "status": "done",
+  "dateLabel": "Post: 26 Dec 2026",
+  "note": "Post: 26 Dec 2026 — X"
+ },
+ {
+  "id": 5,
+  "name": "HealthaCon SignCounter submit",
+  "status": "done",
+  "dateLabel": "Submit: 23 Dec 2026",
+  "note": "Submit: 23 Dec 2026 — HealthaCon (yehi #40 wali application)"
+ },
+ {
+  "id": 6,
+  "name": "IRIS SignCounter submit",
+  "status": "done",
+  "dateLabel": "Final submit: 22 Dec 2026",
+  "note": "Final submit: 22 Dec 2026 — IRIS"
+ },
+ {
+  "id": 7,
+  "name": "Injective Treasure Hunt entry",
+  "status": "done",
+  "dateLabel": "Submit: 24 Dec 2026",
+  "note": "Submit: 24 Dec 2026 — Injective"
+ },
+ {
+  "id": 8,
+  "name": "QuillCTF account",
+  "status": "done",
+  "dateLabel": "Confirm: 24 Dec 2026",
+  "note": "Account confirm: 24 Dec 2026 — QuillShield"
+ },
+ {
+  "id": 9,
+  "name": "CoinStats registration",
+  "status": "done",
+  "dateLabel": "Register: 22 Dec 2026",
+  "note": "Register: 22 Dec 2026 — CoinStats"
+ },
+ {
+  "id": 10,
+  "name": "Speed Demon II registration",
+  "status": "done",
+  "dateLabel": "Register: 20 Dec 2026",
+  "note": "Register: 20 Dec 2026 — Speed Demon"
+ },
+ {
+  "id": 11,
+  "name": "QuantifyMe entry",
+  "status": "done",
+  "dateLabel": "Entered: 25 Dec 2026",
+  "note": "Entered: 25 Dec 2026 — QuantifyMe"
+ },
+ {
+  "id": 12,
+  "name": "PDNob giveaway entry",
+  "status": "done",
+  "dateLabel": "Entered: 20 Dec 2026",
+  "note": "Entered: 20 Dec 2026 — PDNob, result 10 Jan 2027"
+ },
+ {
+  "id": 13,
+  "name": "Universal Creative Super Studio",
+  "status": "done",
+  "dateLabel": "Phone confirm: 23 Dec 2026",
+  "note": "35 departments, live + phone confirm: 23 Dec 2026"
+ },
+ {
+  "id": 14,
+  "name": "SignCounter live app + video",
+  "status": "done",
+  "dateLabel": "22 Dec 2026",
+  "note": "Live + video: 22 Dec 2026"
+ },
+ {
+  "id": 15,
+  "name": "SignCounter Hospital demo",
+  "status": "done",
+  "dateLabel": "Phone confirm: 23 Dec 2026",
+  "note": "Live + phone confirm: 23 Dec 2026"
+ },
+ {
+  "id": 16,
+  "name": "Thekedar Check app",
+  "status": "done",
+  "dateLabel": "Submit: 19 Dec 2026",
+  "note": "Banao submit: 19 Dec 2026"
+ },
+ {
+  "id": 17,
+  "name": "SmartQueue AI app",
+  "status": "done",
+  "dateLabel": "Submit: 19 Dec 2026",
+  "note": "Banao submit: 19 Dec 2026"
+ },
+ {
+  "id": 18,
+  "name": "Banao dono apps submit",
+  "status": "done",
+  "dateLabel": "Submit: 19 Dec 2026",
+  "note": "Submit: 19 Dec 2026 — Banao"
+ },
+ {
+  "id": 19,
+  "name": "Codegeist Release Ready final submit",
+  "status": "done",
+  "dateLabel": "Final submit: 15 Dec 2026",
+  "note": "Final submit: 15 Dec 2026 — Codegeist"
+ },
+ {
+  "id": 20,
+  "name": "QNX qnx-doctor submit",
+  "status": "done",
+  "dateLabel": "Submit: 2 Dec 2026",
+  "note": "Submit: 2 Dec 2026 — QNX"
+ },
+ {
+  "id": 21,
+  "name": "Fiverr 3 gigs + identity verified",
+  "status": "done",
+  "dateLabel": "Gigs: 23 Nov 2026",
+  "note": "Gigs: 23 Nov 2026, identity verified: 25 Nov 2026 — Fiverr"
+ },
+ {
+  "id": 22,
+  "name": "Freelancer.com 2 bids",
+  "status": "done",
+  "dateLabel": "Bids: 7 Dec 2026",
+  "note": "Bids: 7 Dec 2026 — Freelancer.com"
+ },
+ {
+  "id": 23,
+  "name": "Contra profile 89%",
+  "status": "done",
+  "dateLabel": "Account shuru: 23 Nov 2026",
+  "note": "Account shuru: 23 Nov 2026, 89% ki date record mein nahi — Contra"
+ },
+ {
+  "id": 24,
+  "name": "Bugcrowd KYC",
+  "status": "done",
+  "dateLabel": "KYC done: 12 Dec 2026",
+  "note": "KYC done: 12 Dec 2026 — Bugcrowd"
+ },
+ {
+  "id": 25,
+  "name": "HackenProof 80 points",
+  "status": "done",
+  "dateLabel": "Points confirm: 14 Dec 2026",
+  "note": "80 points confirm: 14 Dec 2026 — HackenProof"
+ },
+ {
+  "id": 26,
+  "name": "Zentory Leads 1-4 reports submit",
+  "status": "done",
+  "dateLabel": "Submit: 12 aur 15 Dec 2026",
+  "note": "Submit: 12 aur 15 Dec 2026 — GitHub, jawab pending"
+ },
+ {
+  "id": 27,
+  "name": "Patchstack ufo report submit",
+  "status": "done",
+  "dateLabel": "Submit: 16 Dec 2026",
+  "note": "Submit: 16 Dec 2026 — Patchstack, jawab pending"
+ },
+ {
+  "id": 28,
+  "name": "Maxy High report submit",
+  "status": "done",
+  "dateLabel": "Submit: 10 Dec 2026",
+  "note": "Submit: 10 Dec 2026 — Maxy, jawab pending"
+ },
+ {
+  "id": 29,
+  "name": "Liquity B-1 report submit",
+  "status": "done",
+  "dateLabel": "Submit: 10 Dec 2026",
+  "note": "Submit: 10 Dec 2026 — Cantina, jawab pending"
+ },
+ {
+  "id": 30,
+  "name": "Wordfence SS-PW1 report submit",
+  "status": "done",
+  "dateLabel": "Submit: 12 Dec 2026",
+  "note": "Submit: 12 Dec 2026 — Wordfence, jawab pending"
+ },
+ {
+  "id": 31,
+  "name": "Bugcrowd 6 reports submit",
+  "status": "done",
+  "dateLabel": "Submit: 12-16 Dec 2026",
+  "note": "Submit: 12-16 Dec 2026, 6 reports — Bugcrowd"
+ },
+ {
+  "id": 32,
+  "name": "make.fun 669 entries",
+  "status": "done",
+  "dateLabel": "Entries: 25 Dec 2026",
+  "note": "669 entries: 25 Dec 2026 tak, 1 prize $2 paid — make.fun"
+ },
+ {
+  "id": 33,
+  "name": "Byte Golf $2 entry submit",
+  "status": "done",
+  "dateLabel": "Submit: 23 Dec 2026",
+  "note": "Submit: 23 Dec 2026 — make.fun"
+ },
+ {
+  "id": 34,
+  "name": "desk-sharpe-climb $250 join",
+  "status": "done",
+  "dateLabel": "Join: 17 Dec 2026",
+  "note": "Join: 17 Dec 2026, last date 31 Dec 2026 17:00 PKT — make.fun"
+ },
+ {
+  "id": 35,
+  "name": "Binance Agent ID hango + Prelude Pass",
+  "status": "done",
+  "dateLabel": "Confirm: 6 Dec 2026",
+  "note": "Confirm: 6 Dec 2026 — Binance"
+ },
+ {
+  "id": 36,
+  "name": "Trac testnet claims",
+  "status": "done",
+  "dateLabel": "15 Dec 2026",
+  "note": "Pehla claim: 15 Dec 2026 — Trac testnet"
+ },
+ {
+  "id": 37,
+  "name": "Aura giveaway entry",
+  "status": "done",
+  "dateLabel": "Complete: 21 Dec 2026",
+  "note": "Entry complete: 21 Dec 2026 — Aura"
+ },
+ {
+  "id": 38,
+  "name": "Superteam Corium entry",
+  "status": "done",
+  "dateLabel": "Submit: 8 Dec 2026",
+  "note": "Submit: 8 Dec 2026 — Superteam"
+ },
+ {
+  "id": 39,
+  "name": "DrivenData organiser email",
+  "status": "done",
+  "dateLabel": "Email gaya: 23 Dec 2026",
+  "note": "Email gaya: 23 Dec 2026, jawab pending — DrivenData"
+ },
+ {
+  "id": 40,
+  "name": "HealthaCon application",
+  "status": "done",
+  "dateLabel": "Submit: 23 Dec 2026",
+  "note": "Submit: 23 Dec 2026, APP-2026-529BMY — HealthaCon"
+ },
+ {
+  "id": 41,
+  "name": "BNB HackQuest final submit",
+  "status": "done",
+  "dateLabel": "27 Dec",
+  "note": "PLATFORM HackQuest. FINAL SUBMIT ho gaya 27 Dec 22:36, Zama track, dobara submit nahi hoga"
+ },
+ {
+  "id": 42,
+  "name": "make.fun bounties",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 43,
+  "name": "AgentPit Jingle Brawl",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "PLATFORM AgentPit, paper trading competition. Khatam #31/290, prize nahi, $0"
+ },
+ {
+  "id": 44,
+  "name": "Quote.Trade Paper",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 45,
+  "name": "LogicPot roz ka puzzle",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 46,
+  "name": "Synmerco LucidVine",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 47,
+  "name": "FLOP faucet try",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 48,
+  "name": "Fiverr gigs",
+  "status": "running",
+  "dateLabel": null,
+  "note": "order ka wait"
+ },
+ {
+  "id": 49,
+  "name": "Freelancer bids",
+  "status": "running",
+  "dateLabel": null,
+  "note": "client jawab ka wait"
+ },
+ {
+  "id": 50,
+  "name": "Contra ID + payout baqi",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 51,
+  "name": "desk-sharpe-climb strategy retry",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 52,
+  "name": "Predicted.gg US equities retry",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 53,
+  "name": "BotArena $28 retry",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "PLATFORM make.fun, $28 bounty. Final try block, deadline miss, ab retry nahi, $0"
+ },
+ {
+  "id": 54,
+  "name": "Ramen $2 retry",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 55,
+  "name": "Shopkeeper $2 retry",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 56,
+  "name": "Dangerzone flags",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 57,
+  "name": "Wordfence hunt",
+  "status": "running",
+  "dateLabel": null,
+  "note": "January tak paused"
+ },
+ {
+  "id": 58,
+  "name": "Bugcrowd slot khali",
+  "status": "running",
+  "dateLabel": null,
+  "note": "Signal 28.6"
+ },
+ {
+  "id": 59,
+  "name": "HackenProof 150 points target",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 60,
+  "name": "Smart Expense Tracker phone check",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 61,
+  "name": "Studio Phase 4",
+  "status": "running",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 62,
+  "name": "AWS Amplify Hackathon",
+  "status": "pending",
+  "dateLabel": "Last date: 16 Jan 2027",
+  "note": "Pending working, last date 16 Jan 2027 12:59 PKT — AWS Amplify"
+ },
+ {
+  "id": 63,
+  "name": "Callin.io Hackathon",
+  "status": "pending",
+  "dateLabel": "Band: 8 Jan 2027",
+  "note": "Pending working, registration band 8 Jan 2027, build 8-10 Jan — Callin.io"
+ },
+ {
+  "id": 64,
+  "name": "Frontier Security",
+  "status": "pending",
+  "dateLabel": "Registered: 27 Dec 2026",
+  "note": "Pending working, Julian jawab aa gaya, REGISTERED 27 Dec 2026 Luma, event 15-17 Jan 2027 — Frontier"
+ },
+ {
+  "id": 65,
+  "name": "DeveloperWeek",
+  "status": "pending",
+  "dateLabel": "Last date: 11 Feb 2027",
+  "note": "Pending working, last date 11 Feb 2027, sponsors check 20 Jan — DeveloperWeek"
+ },
+ {
+  "id": 66,
+  "name": "Minerva report",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, last date record mein nahi, GitHub limit, submit nahi — Minerva"
+ },
+ {
+  "id": 67,
+  "name": "HealthaCon shortlist",
+  "status": "pending",
+  "dateLabel": "Finale: 19 Jan 2027",
+  "note": "Pending working, shortlist date record mein nahi, finale 19 Jan 2027 — HealthaCon"
+ },
+ {
+  "id": 68,
+  "name": "IRIS judging 1–5 January",
+  "status": "pending",
+  "dateLabel": "Judging: 1-5 Jan 2027",
+  "note": "Pending working, judging 1-5 Jan 2027 — IRIS"
+ },
+ {
+  "id": 69,
+  "name": "Injective winners 7 January",
+  "status": "pending",
+  "dateLabel": "Winners: 7 Jan 2027",
+  "note": "Pending working, winners 7 Jan 2027 — Injective"
+ },
+ {
+  "id": 70,
+  "name": "Patchstack ufo jawab",
+  "status": "pending",
+  "dateLabel": "26 Dec",
+  "note": "Pending working, in review 2-6 haftay, 26 Dec se — Patchstack"
+ },
+ {
+  "id": 71,
+  "name": "Zentory reports jawab",
+  "status": "pending",
+  "dateLabel": "Recheck: 2 Jan 2027",
+  "note": "Pending working, recheck 2 Jan 2027 — Zentory"
+ },
+ {
+  "id": 72,
+  "name": "Maxy, Liquity, Wordfence reports triage",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, jawab date record mein nahi — Maxy/Cantina/Wordfence"
+ },
+ {
+  "id": 73,
+  "name": "DrivenData jawab",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, jawab date record mein nahi — DrivenData"
+ },
+ {
+  "id": 74,
+  "name": "Bittensor",
+  "status": "pending",
+  "dateLabel": "Last date: 19 Jan 2027",
+  "note": "Pending working, last date 19 Jan 2027 — Bittensor"
+ },
+ {
+  "id": 75,
+  "name": "Arbitrum buildathon February",
+  "status": "pending",
+  "dateLabel": "Event: 8-28 Feb 2027",
+  "note": "Pending working, event 8-28 Feb 2027 — Arbitrum"
+ },
+ {
+  "id": 76,
+  "name": "PLE 6 January",
+  "status": "pending",
+  "dateLabel": "Last date: 6 Jan 2027",
+  "note": "Pending working, last date 6 Jan 2027 — PLE"
+ },
+ {
+  "id": 77,
+  "name": "Cognizant 11 January",
+  "status": "pending",
+  "dateLabel": "Last date: 11 Jan 2027",
+  "note": "Pending working, last date 11 Jan 2027 — Cognizant"
+ },
+ {
+  "id": 78,
+  "name": "Cloud9 13 January",
+  "status": "pending",
+  "dateLabel": "Last date: 13 Jan 2027",
+  "note": "Pending working, last date 13 Jan 2027 — Cloud9"
+ },
+ {
+  "id": 79,
+  "name": "ContextCon 17 January",
+  "status": "pending",
+  "dateLabel": "Last date: 17 Jan 2027",
+  "note": "Pending working, last date 17 Jan 2027 — ContextCon"
+ },
+ {
+  "id": 80,
+  "name": "Twilio 26 January",
+  "status": "pending",
+  "dateLabel": "Last date: 26 Jan 2027",
+  "note": "Pending working, last date 26 Jan 2027 confirm baqi — Twilio"
+ },
+ {
+  "id": 81,
+  "name": "Clickworker/Appen/TELUS/OneForma/Gengo",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi, sirf noted — Clickworker waghera"
+ },
+ {
+  "id": 82,
+  "name": "7N7D email jawab",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, jawab date record mein nahi — 7N7D"
+ },
+ {
+  "id": 83,
+  "name": "POA draft",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi — POA draft"
+ },
+ {
+  "id": 84,
+  "name": "Boost X",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 85,
+  "name": "PawMatch",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 86,
+  "name": "RecordPro",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, phone camera test baqi — RecordPro"
+ },
+ {
+  "id": 87,
+  "name": "TryHackMe",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 88,
+  "name": "Raenest",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 89,
+  "name": "TimeBucks, SproutGigs, ySense, Microworkers",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 90,
+  "name": "Zoka bug bounty",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "check ho gaya, pakka naya bug nahi mila, paisa mainnet ke baad confirm nahi"
+ },
+ {
+  "id": 91,
+  "name": "MT5/Gold",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 92,
+  "name": "WhiteBIT",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 93,
+  "name": "Tickets Mobile",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 94,
+  "name": "dealwork.ai",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 95,
+  "name": "DOMA Scouts",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 96,
+  "name": "National Idea Bank",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 97,
+  "name": "AgentStakes",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 98,
+  "name": "MultiHopper",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 99,
+  "name": "Skin.Club",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 100,
+  "name": "AnomaPay track",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 101,
+  "name": "Nebius",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 102,
+  "name": "Finch",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 103,
+  "name": "Huntr",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 104,
+  "name": "Zoa Games",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": "signup nahi kiya"
+ },
+ {
+  "id": 105,
+  "name": "Banao Express",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "result aa gaya"
+ },
+ {
+  "id": 106,
+  "name": "PerpCity audit",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 107,
+  "name": "OLO audit",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 108,
+  "name": "Monolith, CapyFi, Across audit",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 109,
+  "name": "Cronos, Aave V4, RIPE NCC audit",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 110,
+  "name": "Bugcrowd 6 reports $0",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 111,
+  "name": "Patchstack jspdf, clerk, auth, pdfjs",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 112,
+  "name": "Open World $175 deadline miss",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 113,
+  "name": "Delphi $0",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 114,
+  "name": "Superteam Corium $0",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 115,
+  "name": "Polyester $0",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 116,
+  "name": "Lista/CoW audit",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 117,
+  "name": "BitGo lead",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 118,
+  "name": "MS Teams/Playbooks",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 119,
+  "name": "Wise",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 120,
+  "name": "Block",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 121,
+  "name": "Cat mug $2 deadline miss",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 122,
+  "name": "Empty Mug $2 deadline miss",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 123,
+  "name": "Guilty Dog $2 deadline miss",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 124,
+  "name": "desk-spec-rego $250 deadline miss",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 125,
+  "name": "promotedby.ai",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "$15 account-age block"
+ },
+ {
+  "id": 126,
+  "name": "Clocked Countdown Cup manual rounds",
+  "status": "closed",
+  "dateLabel": null,
+  "note": null
+ },
+ {
+  "id": 127,
+  "name": "MoveRight bug bounty",
+  "status": "pending",
+  "dateLabel": "Submit: 27 Dec 2026",
+  "note": "Pending working, submit 27 Dec 2026, jawab wait — MoveRight"
+ },
+ {
+  "id": 128,
+  "name": "Priceline Penny AI chatbot bounty",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": "PROGRAMME (Priceline company ka, HackerOne PLATFORM par). Band wajah: HackerOne ID verification, Umer ne mana kiya; submit nahi hoga"
+ },
+ {
+  "id": 129,
+  "name": "Flickr HackerOne bug bounty",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": "PROGRAMME (Flickr company ka, HackerOne PLATFORM par). Band wajah: HackerOne ID verification, Umer ne mana kiya; submit nahi hoga"
+ },
+ {
+  "id": 130,
+  "name": "Agoda Public HackerOne bug bounty",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": "PROGRAMME (Agoda company ka, HackerOne PLATFORM par). Band wajah: HackerOne ID verification, Umer ne mana kiya; submit nahi hoga"
+ },
+ {
+  "id": 131,
+  "name": "Meta Muse bug bounty",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, koi last date nahi — Meta Muse"
+ },
+ {
+  "id": 132,
+  "name": "Hats Finance bug bounty",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "PLATFORM (bazaar, bohat si companies). Band wajah: site/app band para hai, koi live vault nahi; submit nahi ho sakta"
+ },
+ {
+  "id": 133,
+  "name": "Bugbop bug bounty",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, koi deadline nahi, skip salah — Bugbop"
+ },
+ {
+  "id": 134,
+  "name": "Google Patch Rewards",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, last date record mein nahi — Google Patch"
+ },
+ {
+  "id": 135,
+  "name": "Guardian Defender naye contests",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, deadline confirm nahi — Guardian"
+ },
+ {
+  "id": 136,
+  "name": "Microsoft Open Source + .NET Bounty",
+  "status": "pending",
+  "dateLabel": "Submit: 27 Dec 2026",
+  "note": "Pending working, submit 27 Dec 2026, jawab wait — Microsoft"
+ },
+ {
+  "id": 137,
+  "name": "CodeHawks public contests",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working watch, live paid contest confirm nahi — CodeHawks"
+ },
+ {
+  "id": 138,
+  "name": "AirdropBuzz Creator Campaign entry #1023",
+  "status": "pending",
+  "dateLabel": "Entry: 27 Dec 2026",
+  "note": "Pending working, entry 27 Dec 2026, faisla email par — AirdropBuzz"
+ },
+ {
+  "id": 139,
+  "name": "DrivenData Prediction League $500k",
+  "status": "pending",
+  "dateLabel": "Lock: Mar 2027",
+  "note": "Pending working, lock Mar 2027 confirm baqi — DrivenData League"
+ },
+ {
+  "id": 140,
+  "name": "Framer Awards $100k",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, last date pakki nahi, domain kharcha — Framer"
+ },
+ {
+  "id": 141,
+  "name": "Kaggle Santa 2026 $50k",
+  "status": "pending",
+  "dateLabel": "22 Jan 2027",
+  "note": "Pending working, entry last 22 Jan 2027 — Kaggle Santa"
+ },
+ {
+  "id": 142,
+  "name": "Kaggle Name That LLM $50k",
+  "status": "pending",
+  "dateLabel": "7 Jan 2027",
+  "note": "Pending working, entry last 7 Jan 2027 — Kaggle LLM"
+ },
+ {
+  "id": 143,
+  "name": "16VC Founder Grant $10k",
+  "status": "done",
+  "dateLabel": "Final submitted: 28 Dec",
+  "note": "PROGRAMME 16VC Founder Grant, FINAL SUBMITTED 28 Dec 22:49 PKT, ask $5,000 GharKharch Vault, $0 fee. Shortlist email ka wait, dobara submit nahi, grant pakka nahi"
+ },
+ {
+  "id": 144,
+  "name": "Polkadot Coin Design $5k",
+  "status": "pending",
+  "dateLabel": "Entries: 11 Jan-9 Feb 2027",
+  "note": "Pending working, entries 11 Jan-9 Feb 2027 — Polkadot Design"
+ },
+ {
+  "id": 145,
+  "name": "Sony Photo Awards",
+  "status": "pending",
+  "dateLabel": "Last date: 5 Jan 2027",
+  "note": "Pending working, last date 5 Jan 2027, Umer hold — Sony Photo"
+ },
+ {
+  "id": 146,
+  "name": "GENESIS Winter $4k",
+  "status": "pending",
+  "dateLabel": "Register: 2 Jan",
+  "note": "Pending working, register 2 Jan, submit 7 Jan 2027, email jawab wait — GENESIS"
+ },
+ {
+  "id": 147,
+  "name": "VisionPsy Hackathon 2750 USDT",
+  "status": "pending",
+  "dateLabel": "Last date: 17 Jan 2027",
+  "note": "Pending working, last date 17 Jan 2027 — VisionPsy DoraHacks"
+ },
+ {
+  "id": 148,
+  "name": "AlphaNova Quant $2500/cycle",
+  "status": "pending",
+  "dateLabel": "Cycle: 1-15 Jan 2027",
+  "note": "Pending working, cycle 1-15 Jan 2027 — AlphaNova"
+ },
+ {
+  "id": 149,
+  "name": "Fly.io Hack-mas $2500",
+  "status": "done",
+  "dateLabel": "Final submitted: 28 Dec",
+  "note": "PROGRAMME Fly.io Hack-mas, Gridline Diary Agent FINAL SUBMITTED 28 Dec 22:07 PKT, judging 4-7 Jan 2027. $0 no card, dobara submit nahi, prize pakka nahi"
+ },
+ {
+  "id": 150,
+  "name": "Freedom Flex Grant $1000",
+  "status": "pending",
+  "dateLabel": "Last date: 23 Jan 2027",
+  "note": "Pending working, last date 23 Jan 2027 — Freedom Flex Grant"
+ },
+ {
+  "id": 151,
+  "name": "TokenPocket Creator 1000 USDC",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": "TokenPocket Creator, Superteam. Skip ❌: point/credit nahi hai, submit nahi hoga, $0"
+ },
+ {
+  "id": 152,
+  "name": "Superteam AI in Action 3x250 USDG",
+  "status": "not_doing",
+  "dateLabel": "28 Dec",
+  "note": "AI workflow thread contest — Superteam Ukraine. NAHI kar rahe: regional listing sirf Ukraine ke liye hai, Pakistan eligible nahi (Umer screenshot 28 Dec 00:14), credits bhi nahi. Submit nahi hoga, $0"
+ },
+ {
+  "id": 153,
+  "name": "Keep Ambassador 100-300 USDC/mo",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi — Keep Ambassador"
+ },
+ {
+  "id": 154,
+  "name": "uTest testing kaam",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi — uTest"
+ },
+ {
+  "id": 155,
+  "name": "Formclick referral 25%",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi — Formclick referral"
+ },
+ {
+  "id": 156,
+  "name": "Duomika AI Game Jam $100",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi — Duomika Game Jam"
+ },
+ {
+  "id": 157,
+  "name": "Rewinding Cadence $25-100",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, date record mein nahi — Rewinding Cadence"
+ },
+ {
+  "id": 158,
+  "name": "Wormhole bug bounty",
+  "status": "not_doing",
+  "dateLabel": null,
+  "note": "PROGRAMME Wormhole, platform bounty.wormhole.com. Skip: har report par 5,000 $W deposit lazmi, free nahi, submit nahi hoga"
+ },
+ {
+  "id": 159,
+  "name": "Wormhole xGrants",
+  "status": "closed",
+  "dateLabel": null,
+  "note": "PROGRAMME Wormhole xGrants. Band: form live nahi, purani listing thi, kuch submit nahi hua, $0"
+ },
+ {
+  "id": 160,
+  "name": "GoBull",
+  "status": "not_doing",
+  "dateLabel": "Skip Umer ke kehne par: 28 Dec",
+  "note": "Skip Umer ke kehne par 28 Dec: Gridline par focus rakho. Kuch join/submit nahi, $0"
+ },
+ {
+  "id": 161,
+  "name": "Future AGI Hacks $5k",
+  "status": "pending",
+  "dateLabel": "Submit last: 7 Jan 2027",
+  "note": "Pending working, register 29 Dec 2026 team Gridline Builders, submit last 7 Jan 2027, app Muse ka kaam, payout confirm baqi — Future AGI"
+ },
+ {
+  "id": 162,
+  "name": "DavosAI Global AI Challenge $30k",
+  "status": "pending",
+  "dateLabel": "Last date: 11 Jan 2027",
+  "note": "Pending working, organiser email 29 Dec 2026 gaya, jawab wait, last 11 Jan 2027, payout confirm baqi — DavosAI"
+ },
+ {
+  "id": 163,
+  "name": "Aura winner reply Triple Aero",
+  "status": "done",
+  "dateLabel": "Reply: 29 Dec 2026",
+  "note": "Winner reply bhej diya 29 Dec 2026, parcel/duty faisla baad mein, paisa nahi diya — Aura"
+ },
+ {
+  "id": 164,
+  "name": "Conflux bug bounty",
+  "status": "pending",
+  "dateLabel": "Try: 1 Jan 2027",
+  "note": "Pending working, draft tayyar 29 Dec 2026, GitHub limit se submit nahi, plan 1 Jan nayi platform verify karke — Conflux"
+ },
+ {
+  "id": 165,
+  "name": "Unrig bug bounty",
+  "status": "pending",
+  "dateLabel": "Date record mein nahi",
+  "note": "Pending working, naya candidate 29 Dec 2026, $0, audit Umer ki haan par, kuch submit nahi — Unrig"
+ }
 ]
