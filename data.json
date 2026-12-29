@@ -969,15 +969,15 @@
   "id": 139,
   "name": "DrivenData Prediction League $500k",
   "status": "pending",
-  "dateLabel": "Lock: Mar 2027",
-  "note": "Pending working, lock Mar 2027 confirm baqi — DrivenData League"
+  "dateLabel": "Lock: 1 Mar 2027",
+  "note": "Pending working, deep-check 29 Dec 2026 rakho salah, lock 1 Mar 2027, payout jawab wait — DrivenData League"
  },
  {
   "id": 140,
   "name": "Framer Awards $100k",
-  "status": "pending",
-  "dateLabel": "Date record mein nahi",
-  "note": "Pending working, last date pakki nahi, domain kharcha — Framer"
+  "status": "not_doing",
+  "dateLabel": "Skip: 29 Dec 2026",
+  "note": "Skip ❌ deep-check 29 Dec 2026: custom domain lazmi, $10-15/mo lagega, $0 rule ke khilaf, submit nahi hoga — Framer"
  },
  {
   "id": 141,
