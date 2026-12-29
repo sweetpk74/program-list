@@ -1150,8 +1150,8 @@
  {
   "id": 165,
   "name": "Unrig bug bounty",
-  "status": "pending",
-  "dateLabel": "Date record mein nahi",
-  "note": "Pending working, naya candidate 29 Dec 2026, $0, audit Umer ki haan par, kuch submit nahi — Unrig"
+  "status": "closed",
+  "dateLabel": null,
+  "note": "Band: audit 29 Dec 2026, 19 contracts check, pakka naya bug nahi, kuch submit nahi, $0 — Unrig"
  }
 ]
