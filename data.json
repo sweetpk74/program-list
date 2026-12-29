@@ -1150,8 +1150,8 @@
  {
   "id": 165,
   "name": "Unrig bug bounty",
-  "status": "pending",
-  "dateLabel": "Date record mein nahi",
-  "note": "Pending working, deep-check round 2 lead hunt 29 Dec 2026 Umer ke kehne par, kuch submit nahi — Unrig"
+  "status": "closed",
+  "dateLabel": null,
+  "note": "Band: deep-check round 2 bhi 29 Dec 2026, 3 naye angle check, lead nahi mila, kuch submit nahi, $0 — Unrig"
  }
 ]
