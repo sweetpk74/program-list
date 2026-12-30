@@ -34,7 +34,7 @@ h2{{font-size:21px;margin:24px 0 10px}} .card{{background:#111c2e;border:1px sol
 .date{{display:inline-block;margin-top:7px;padding:6px 10px;border-radius:999px;background:#facc15;color:#111827;font-size:16px;font-weight:800}}
 .note{{color:#a9bccd;font-size:14px;margin-top:6px;line-height:1.45}} .hidden{{display:none}}
 </style></head><body><div class="wrap">
-<h1>Program List</h1><div class="sub">Kul {len(programs)} programme — submit aur pending par 📅 date naam ke neechay hai. Update: 29 Dec 2026</div>
+<h1>Program List</h1><div class="sub">Kul {len(programs)} programme — submit aur pending par 📅 date naam ke neechay hai. Update: 30 Dec 2026</div>
 <input id="q" type="search" placeholder="Search karo — naam ya date, masalan Fly.io ya 16 Jan 2027" oninput="filterRows()">
 {''.join(sections)}
 </div><script>
