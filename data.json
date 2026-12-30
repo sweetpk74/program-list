@@ -303,9 +303,9 @@
  {
   "id": 44,
   "name": "Quote.Trade Paper",
-  "status": "running",
-  "dateLabel": null,
-  "note": null
+  "status": "closed",
+  "dateLabel": "Band: 29 Dec 2026",
+  "note": "Band 29 Dec 2026, paper equity $989.62, asli paisa $0, payout confirm nahi — Quote.Trade Paper"
  },
  {
   "id": 45,
