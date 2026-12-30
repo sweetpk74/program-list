@@ -529,7 +529,7 @@
   "name": "PLE 6 January",
   "status": "pending",
   "dateLabel": "Last date: 6 Jan 2027",
-  "note": "Pending working, tayyari pack 29 Dec 2026, Docker run baqi, last 6 Jan 2027 — PLE Google Kaggle"
+  "note": "Pending working, OpenRouter check fail theek karna chal raha hai 30 Dec 2026, writeup baqi, Kaggle verification rukawat aa sakti hai — PLE Google Kaggle"
  },
  {
   "id": 77,
@@ -989,9 +989,9 @@
  {
   "id": 142,
   "name": "Kaggle Name That LLM $50k",
-  "status": "pending",
-  "dateLabel": "7 Jan 2027",
-  "note": "Pending working, Umer faisla 29 Dec 2026 rakho kaam karo, entry band 7 Jan 2027 — Kaggle LLM"
+  "status": "closed",
+  "dateLabel": "Band: 30 Dec 2026",
+  "note": "Band, 30 Dec 2026 identity verification fail, Join/submit nahi hua, $0, account safe — Kaggle LLM"
  },
  {
   "id": 143,
@@ -1010,16 +1010,16 @@
  {
   "id": 145,
   "name": "Sony Photo Awards",
-  "status": "pending",
-  "dateLabel": "Last date: 5 Jan 2027",
-  "note": "Pending working, last date 5 Jan 2027, Umer hold — Sony Photo"
+  "status": "not_doing",
+  "dateLabel": "Skip: 29 Dec 2026",
+  "note": "Skip ❌ Umer faisla 29 Dec 2026: apni real photos nahi bhejni, submit nahi hoga, $0 — Sony Photo"
  },
  {
   "id": 146,
   "name": "GENESIS Winter $4k",
-  "status": "pending",
-  "dateLabel": "Register: 2 Jan",
-  "note": "Pending working, deep-check + registration pack tayyar 29 Dec 2026, register 1 Jan Umer ka step, submit 7 Jan — GENESIS"
+  "status": "running",
+  "dateLabel": "Submit: 7 Jan 2027",
+  "note": "Register ho gaya 30 Dec 2026, YOU ARE IN, track Development & Engineering, solo, $0. Task 3 Jan 13:00 PKT, app fresh banegi purani apps jaisi nahi, submit 7 Jan 20:00 — GENESIS"
  },
  {
   "id": 147,
@@ -1031,9 +1031,9 @@
  {
   "id": 148,
   "name": "AlphaNova Quant $2500/cycle",
-  "status": "pending",
-  "dateLabel": "Cycle: 1-15 Jan 2027",
-  "note": "Pending working, deep-check + pack 29 Dec 2026, cycle 4 target 1-15 Jan, payout email baqi — AlphaNova"
+  "status": "running",
+  "dateLabel": "Cycle 4: 1-15 Jan 2027",
+  "note": "Account ban gaya 30 Dec 2026, username alphagrid, email verified, $0. Payout email jawab pending, model submit payout confirm ke baad hi — AlphaNova"
  },
  {
   "id": 149,
@@ -1124,7 +1124,7 @@
   "name": "Future AGI Hacks $5k",
   "status": "pending",
   "dateLabel": "Submit last: 7 Jan 2027",
-  "note": "Pending working, app HajriDone ban gaya 29 Dec 2026, phone check baqi, submit last 7 Jan 2027 — Future AGI"
+  "note": "Pending working, HajriDone v6 tayyar 30 Dec 2026, phone check + free Cloud key baqi, submit 7 Jan 23:29 se pehle haan par — Future AGI"
  },
  {
   "id": 162,
@@ -1144,8 +1144,8 @@
   "id": 164,
   "name": "Conflux bug bounty",
   "status": "pending",
-  "dateLabel": "Try: 30/31 Dec",
-  "note": "Pending working, draft re-check PASS 29 Dec 2026, free GitHub try 30/31 Dec, nayi platform par 100 CFX stake hai Umer ki haan baghair nahi — Conflux"
+  "dateLabel": "Form try: 31 Dec 2026",
+  "note": "Pending working, draft tayyar, 31 Dec subah form ik-ik, GitHub limit aye to rukna, 100 CFX stake wala route haan baghair nahi — Conflux"
  },
  {
   "id": 165,
